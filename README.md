@@ -21,8 +21,8 @@ I am interested in IT support, service desk, desktop support, application suppor
 | Project | Focus |
 | --- | --- |
 | [Flask Image Recognition](https://github.com/NimjeHarsh/Flask_Image_Recognition) | Software quality, dependency troubleshooting, automated tests and continuous integration; contributions to an existing application |
-| [Movie Ticket Booking](https://github.com/NimjeHarsh/Startercode_Assignment4) | Python packaging, unit and acceptance testing, and release verification based on provided starter code |
-| [Polygon Checker](https://github.com/NimjeHarsh/Assignment2---CSCN73030) | C programming, validation and geometric calculations with automated unit tests |
+| [Movie Ticket Booking](https://github.com/NimjeHarsh/Movie-Ticket-Booking-System) | Python packaging, unit and acceptance testing, and release verification based on provided starter code |
+| [Polygon Checker](https://github.com/NimjeHarsh/Polygon-Checker-Unit-Testing) | C programming, validation and geometric calculations with automated unit tests |
 | [Rock, Paper, Scissors](https://github.com/NimjeHarsh/RockPaperScissors_TDD) | Rule-based logic and unit testing practice |
 
 ## Additional academic experience
