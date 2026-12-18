@@ -2,7 +2,7 @@
 
 Bachelor of Computer Science student at Conestoga College | Waterloo, Ontario, Canada
 
-**Seeking a co-op opportunity from April to September 2027.** Open to relocation across Ontario.
+**Seeking a co-op opportunity from May to August 2027.** Open to relocation across Ontario.
 
 I am interested in IT support, service desk, desktop support, application support and software quality assurance. My academic experience includes troubleshooting Windows and Linux environments, networking fundamentals, database queries, software testing and build automation. My customer service experience complements my technical learning.
 
